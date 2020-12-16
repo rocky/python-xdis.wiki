@@ -26,8 +26,8 @@
 
     $ emacs xdis/version.py
     $ source xdis/version.py
-    $ echo $VERSION
-    $ git commit -m"Get ready for release $VERSION" .
+    $ echo $__version__
+    $ git commit -m"Get ready for release $__version__" .
 
 
 # Update ChangeLog:
@@ -53,7 +53,7 @@
 
 # Update NEWS.md from master branch
 
-    $ git commit -m"Get ready for release $VERSION" .
+    $ git commit -m"Get ready for release $__version__" .
     $ git push origin HEAD
 
 # Check against all versions
@@ -64,10 +64,10 @@
 
     $ admin-tools/make-dist-older.sh
 	$ pyenv local 3.8.5
-	$ twine check dist/xdis-$VERSION*
-    $ git tag release-python-2.4-$VERSION
+	$ twine check dist/xdis-$__version__*
+    $ git tag release-python-2.4-$__version__
     $ . ./admin-tools/make-dist-newer.sh
-	$ twine check dist/xdis-$VERSION*
+	$ twine check dist/xdis-$__version__*
 
 # Check package on github
 
@@ -87,7 +87,7 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 Todo: turn this into a script in `admin-tools`
 
 	$ pushd /tmp/gittest
-	$ pip install -e git://github.com/rocky/python-xdis.git@$VERSION#egg=xdis
+	$ pip install -e git://github.com/rocky/python-xdis.git@$__version__#egg=xdis
 	$ pydisasm --version
 	$ pip uninstall xdis
 	$ popd
@@ -95,7 +95,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Get on PyPI
 
-	$ twine upload dist/xdis-${VERSION}*
+	$ twine upload dist/xdis-${__version__}*
 
 Check on https://pypi.org/project/xdis/
 
@@ -106,4 +106,4 @@ Check on https://pypi.org/project/xdis/
 
 # Move dist files to uploaded
 
-	$ mv -v dist/xdis-${VERSION}* dist/uploaded
+	$ mv -v dist/xdis-${__version__}* dist/uploaded
