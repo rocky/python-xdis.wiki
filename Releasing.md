@@ -56,7 +56,7 @@
     $ git commit -m"Get ready for release $__version__" .
     $ git push origin HEAD
 
-# Check against all versions
+# Check against older versions
 
     $ admin-tools/check-older-versions.sh
 
