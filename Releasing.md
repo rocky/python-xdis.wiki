@@ -75,6 +75,7 @@
 	$ pyenv local 3.8.4
 	$ pip install -e git://github.com/rocky/python-xdis.git#egg=xdis
 	$ pydisasm --version
+        $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
 	$ pip uninstall xdis
 	$ popd
 
@@ -89,6 +90,7 @@ Todo: turn this into a script in `admin-tools`
 	$ pushd /tmp/gittest
 	$ pip install -e git://github.com/rocky/python-xdis.git@$__version__#egg=xdis
 	$ pydisasm --version
+        $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc 
 	$ pip uninstall xdis
 	$ popd
 
