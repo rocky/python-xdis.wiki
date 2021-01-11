@@ -63,21 +63,21 @@
 # Make packages and tag
 
     $ admin-tools/make-dist-older.sh
-	$ pyenv local 3.9.1
-	$ twine check dist/xdis-$__version__*
-    $ git tag release-python-2.4-$__version__
-    $ . ./admin-tools/make-dist-newer.sh
-	$ twine check dist/xdis-$__version__*
+        $ pyenv local 3.9.1
+        $ twine check dist/xdis-$__version__*
+        $ git tag release-python-2.4-$__version__
+        $ . ./admin-tools/make-dist-newer.sh
+        $ twine check dist/xdis-$__version__*
 
 # Check package on github
 
-	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-	$ pyenv local 3.8.4
-	$ pip install -e git://github.com/rocky/python-xdis.git#egg=xdis
-	$ pydisasm --version
+        $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
+        $ pyenv local 3.8.4
+        $ pip install -e git://github.com/rocky/python-xdis.git#egg=xdis
+        $ pydisasm --version
         $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
-	$ pip uninstall xdis
-	$ popd
+        $ pip uninstall xdis
+        $ popd
 
 # Release on Github
 
@@ -87,17 +87,17 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 
 Todo: turn this into a script in `admin-tools`
 
-	$ pushd /tmp/gittest
-	$ pip install -e git://github.com/rocky/python-xdis.git@$__version__#egg=xdis
-	$ pydisasm --version
+        $ pushd /tmp/gittest
+        $ pip install -e git://github.com/rocky/python-xdis.git@$__version__#egg=xdis
+        $ pydisasm --version
         $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc 
-	$ pip uninstall xdis
-	$ popd
+        $ pip uninstall xdis
+        $ popd
 
 
 # Get on PyPI
 
-	$ twine upload dist/xdis-${__version__}*
+        $ twine upload dist/xdis-${__version__}*
 
 Check on https://pypi.org/project/xdis/
 
@@ -108,4 +108,4 @@ Check on https://pypi.org/project/xdis/
 
 # Move dist files to uploaded
 
-	$ mv -v dist/xdis-${__version__}* dist/uploaded
+        $ mv -v dist/xdis-${__version__}* dist/uploaded
