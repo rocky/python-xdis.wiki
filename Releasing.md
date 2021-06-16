@@ -109,3 +109,9 @@ Check on https://pypi.org/project/xdis/
 # Move dist files to uploaded
 
     $ mv -v dist/xdis-${__version__}* dist/uploaded
+
+# Bump version to dev
+
+In `xdis/version.py bump number and add `.dev0`.
+
+
