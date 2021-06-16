@@ -63,7 +63,7 @@
 # Make packages and tag
 
     $ admin-tools/make-dist-older.sh
-    $ pyenv local 3.9.1
+    $ pyenv local 3.9.5
     $ twine check dist/xdis-$__version__*
     $ git tag release-python-2.4-$__version__
     $ . ./admin-tools/make-dist-newer.sh
