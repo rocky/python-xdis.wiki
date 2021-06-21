@@ -13,8 +13,9 @@
 - [Check package on github](#check-package-on-github)
 - [Release on Github](#release-on-github)
 - [Get on PyPI](#get-on-pypi)
-- [Push tags:](#push-tags)
+- [Push/pull tags:](#pushpull-tags)
 - [Move dist files to uploaded](#move-dist-files-to-uploaded)
+- [Bump version to dev](#bump-version-to-dev)
 
 <!-- markdown-toc end -->
 
@@ -90,7 +91,7 @@ Todo: turn this into a script in `admin-tools`
     $ pushd /tmp/gittest
     $ pip install -e git://github.com/rocky/python-xdis.git@$__version__#egg=xdis
     $ pydisasm --version
-    $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc 
+    $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
     $ pip uninstall xdis
     $ popd
 
@@ -113,5 +114,3 @@ Check on https://pypi.org/project/xdis/
 # Bump version to dev
 
 In `xdis/version.py bump number and add `.dev0`.
-
-
