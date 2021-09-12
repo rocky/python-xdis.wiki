@@ -61,7 +61,7 @@
 
 # Check against older versions
 
-    $ admin-tools/check-older-versions.sh
+    $ admin-tools/check-2.4-2.7-versions.sh
 
 # Make packages and tag
 
