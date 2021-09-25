@@ -46,8 +46,23 @@
 # Make sure pyenv is running and check newer versions
 
     $ admin-tools/check-newest-versions.sh
-    $ admin-tools/check-3.3-3.5-versions.sh
+
+# Python 3.3-3.5
+
+    $ . ./admin-tools/setup-python-3.3.sh
+    $ git merge master
+    $ make check-full
+    
+# Python 3.1-3.2
+    $ . ./admin-tools/setup-python-3.1.sh
+    $ git merge python-3.3-to-3.5
     $ admin-tools/check-3.1-3.2-versions.sh
+
+# Python 2.4-2.7
+    $ . ./admin-tools/setup-python-2.4.sh
+    $ git merge python-3.1-to-3.2
+    $ make check-full
+    $ . ./admin-tools/check-2.4-2.7-versions.sh 
 
 # Switch to python-2.4, sync that up and build that first since it creates a tarball which we don't want.
 
