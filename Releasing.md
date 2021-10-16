@@ -52,6 +52,7 @@
     $ . ./admin-tools/setup-python-3.3.sh
     $ git merge master
     $ make check-full
+    $ ./admin-tools/check-3.3-3.5-versions.sh
     
 # Python 3.1-3.2
     $ . ./admin-tools/setup-python-3.1.sh
