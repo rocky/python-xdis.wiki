@@ -54,7 +54,7 @@
     $ make check-full
     $ ./admin-tools/check-3.3-3.5-versions.sh
     $ git push origin HEAD
-    
+
 # Python 3.1-3.2
     $ . ./admin-tools/setup-python-3.1.sh
     $ git merge python-3.3-to-3.5
@@ -65,7 +65,7 @@
     $ . ./admin-tools/setup-python-2.4.sh
     $ git merge python-3.1-to-3.2
     $ make check-full
-    $ . ./admin-tools/check-2.4-2.7-versions.sh 
+    $ . ./admin-tools/check-2.4-2.7-versions.sh
     $ git push origin HEAD
 
 # Make packages and tag
@@ -83,7 +83,7 @@
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
     $ pyenv local 3.8.6
-    $ pip install -e git://github.com/rocky/python-xdis.git#egg=xdis
+    $ pip install -e git+https://github.com/rocky/python-xdis#egg=xdis
     $ pydisasm --version
     $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
     $ pip uninstall xdis
@@ -98,7 +98,7 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 Todo: turn this into a script in `admin-tools`
 
     $ pushd /tmp/gittest
-    $ pip install -e git://github.com/rocky/python-xdis.git@$__version__#egg=xdis
+    $ pip install -e git+https://github.com/rocky/python-xdis@$__version__#egg=xdis
     $ pydisasm --version
     $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
     $ pip uninstall xdis
