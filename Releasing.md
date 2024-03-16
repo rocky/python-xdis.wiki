@@ -9,8 +9,8 @@
 - [Make sure pyenv is running and check newer versions](#make-sure-pyenv-is-running-and-check-newer-versions)
 - [Python 3.6 to 3.10](#python-36-to-310)
 - [Python 3.3 to 3.5](#python-33-to-35)
-- [Python 3.0-3.2](#python-30-32)
-- [Python 2.4-2.7](#python-24-27)
+- [Python 3.0 to 3.2](#python-30-to-32)
+- [Python 2.4 to 2.7](#python-24-to-27)
 - [Make packages and tag](#make-packages-and-tag)
 - [Check package on github](#check-package-on-github)
 - [Release on Github](#release-on-github)
@@ -68,14 +68,14 @@
     $ ./admin-tools/check-3.3-3.5-versions.sh
     $ git push origin HEAD
 
-# Python 3.0-3.2
+# Python 3.0 to 3.2
 
     $ ./admin-tools/merge-for-3.0.sh
     $ make check-full
     $ admin-tools/check-3.0-3.2-versions.sh
     $ git push origin HEAD
 
-# Python 2.4-2.7
+# Python 2.4 to 2.7
 
     $ ./admin-tools/merge-for-2.4.sh
     $ make check-full
