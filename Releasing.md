@@ -86,11 +86,14 @@
 
     $ admin-tools/make-dist-2.4-2.7.sh
     $ pyenv local 3.9
-    $ twine check dist/xdis-$__version__*
     $ git tag release-python-2.4-$__version__
+    $ twine check dist/xdis-$__version__*
     $ . ./admin-tools/make-dist-3.0-3.2.sh
+    $ git tag release-python-3.0-$__version__
     $ . ./admin-tools/make-dist-3.3-3.5.sh
+    $ git tag release-python-3.3-$__version__
     $ . ./admin-tools/make-dist-3.6-3.10.sh
+    $ git tag release-python-3.6-$__version__
     $ . ./admin-tools/make-dist-newest.sh
     $ twine check dist/xdis-$__version__*
 
