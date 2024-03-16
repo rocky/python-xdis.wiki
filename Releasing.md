@@ -2,13 +2,15 @@
 **Table of Contents**
 
 - [Get latest sources:](#get-latest-sources)
+- [Check that new Pythons haven't been released](#check-that-new-pythons-havent-been-released)
 - [Change version in xdis/version.py.](#change-version-in-xdisversionpy)
 - [Update ChangeLog:](#update-changelog)
 - [Update NEWS.md from ChangeLog. Then:](#update-newsmd-from-changelog-then)
 - [Make sure pyenv is running and check newer versions](#make-sure-pyenv-is-running-and-check-newer-versions)
-- [Switch to python-2.4, sync that up and build that first since it creates a tarball which we don't want.](#switch-to-python-24-sync-that-up-and-build-that-first-since-it-creates-a-tarball-which-we-dont-want)
-- [Update NEWS.md from master branch](#update-newsmd-from-master-branch)
-- [Check against older versions](#check-against-older-versions)
+- [Python 3.6 to 3.10](#python-36-to-310)
+- [Python 3.3 to 3.5](#python-33-to-35)
+- [Python 3.0-3.2](#python-30-32)
+- [Python 2.4-2.7](#python-24-27)
 - [Make packages and tag](#make-packages-and-tag)
 - [Check package on github](#check-package-on-github)
 - [Release on Github](#release-on-github)
