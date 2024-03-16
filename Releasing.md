@@ -23,6 +23,10 @@
 
     $ git pull
 
+# Check that new Pythons haven't been released
+
+    $ cd ~/.pyenv/plugins/python-build/../.. && git pull && cd -
+
 # Change version in xdis/version.py.
 
     $ emacs xdis/version.py
@@ -47,23 +51,31 @@
 
     $ admin-tools/check-newest-versions.sh
 
-# Python 3.3-3.5
+# Python 3.6 to 3.10
 
-    $ . ./admin-tools/setup-python-3.3.sh
-    $ git merge master
+    $ ./admin-tools/merge-for-3.6.sh
+    $ git commit && git commit .
+    $ make check-full
+    $ ./admin-tools/check-3.6-3.10-versions.sh
+    $ git push origin HEAD
+
+# Python 3.3 to 3.5
+
+    $ ./admin-tools/merge-for-3.3.sh
     $ make check-full
     $ ./admin-tools/check-3.3-3.5-versions.sh
     $ git push origin HEAD
 
 # Python 3.0-3.2
-    $ . ./admin-tools/setup-python-3.0.sh
-    $ git merge python-3.3-to-3.5
+
+    $ ./admin-tools/merge-for-3.0.sh
+    $ make check-full
     $ admin-tools/check-3.0-3.2-versions.sh
     $ git push origin HEAD
 
 # Python 2.4-2.7
-    $ . ./admin-tools/setup-python-2.4.sh
-    $ git merge python-3.0-to-3.2
+
+    $ ./admin-tools/merge-for-2.4.sh
     $ make check-full
     $ . ./admin-tools/check-2.4-2.7-versions.sh
     $ git push origin HEAD
@@ -71,12 +83,13 @@
 # Make packages and tag
 
     $ admin-tools/make-dist-2.4-2.7.sh
-    $ pyenv local 3.9.7
+    $ pyenv local 3.9
     $ twine check dist/xdis-$__version__*
     $ git tag release-python-2.4-$__version__
     $ . ./admin-tools/make-dist-3.0-3.2.sh
     $ . ./admin-tools/make-dist-3.3-3.5.sh
-    $ . ./admin-tools/make-dist-newer.sh
+    $ . ./admin-tools/make-dist-3.6-3.10.sh
+    $ . ./admin-tools/make-dist-newest.sh
     $ twine check dist/xdis-$__version__*
 
 # Check package on github
