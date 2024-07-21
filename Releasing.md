@@ -100,7 +100,7 @@
 # Check package on github
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local 3.8.6
+    $ pyenv local 3.8.18
     $ pip install -e git+https://github.com/rocky/python-xdis#egg=xdis
     $ pydisasm --version
     $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
