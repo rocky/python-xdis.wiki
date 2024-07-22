@@ -125,7 +125,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Get on PyPI
 
-    $ twine upload dist/xdis-${__version__}*
+    $ twine upload dist/trepan2-${__version__}*.{whl,gz}
 
 Check on https://pypi.org/project/xdis/
 
@@ -140,4 +140,4 @@ Check on https://pypi.org/project/xdis/
 
 # Bump version to dev
 
-In `xdis/version.py bump number and add `.dev0`.
+In `xdis/version.py`, bump number and add `.dev0`.
