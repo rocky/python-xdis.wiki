@@ -40,6 +40,8 @@
 # Update ChangeLog:
 
     $ make ChangeLog
+	$ diff < ChangeLog-spell-corrected.diff
+    $ codespell ChangeLog # and fix new errors
 
 #  Update NEWS.md from ChangeLog. Then:
 
@@ -59,43 +61,40 @@
     $ git commit && git commit .
     $ make check-full
     $ ./admin-tools/check-3.6-3.10-versions.sh
-    $ git push origin HEAD
 
 # Python 3.3 to 3.5
 
     $ ./admin-tools/merge-for-3.3.sh
     $ make check-full
     $ ./admin-tools/check-3.3-3.5-versions.sh
-    $ git push origin HEAD
 
 # Python 3.0 to 3.2
 
     $ ./admin-tools/merge-for-3.0.sh
     $ make check-full
     $ admin-tools/check-3.0-3.2-versions.sh
-    $ git push origin HEAD
 
 # Python 2.4 to 2.7
 
     $ ./admin-tools/merge-for-2.4.sh
     $ make check-full
     $ . ./admin-tools/check-2.4-2.7-versions.sh
-    $ git push origin HEAD
+    $ git push
 
 # Make packages and tag
 
     $ admin-tools/make-dist-2.4-2.7.sh
     $ pyenv local 3.9
-    $ git tag release-python-2.4-$__version__
-    $ twine check dist/xdis-$__version__*
-    $ . ./admin-tools/make-dist-3.0-3.2.sh
+    # $ git tag release-python-2.4-$__version__
+    # $ twine check dist/xdis-$__version__*
+    $ ./admin-tools/make-dist-3.0-3.2.sh
     $ git tag release-python-3.0-$__version__
-    $ . ./admin-tools/make-dist-3.3-3.5.sh
+    $ ./admin-tools/make-dist-3.3-3.5.sh
     $ git tag release-python-3.3-$__version__
-    $ . ./admin-tools/make-dist-3.6-3.10.sh
+    $ ./admin-tools/make-dist-3.6-3.10.sh
     $ git tag release-python-3.6-$__version__
-    $ . ./admin-tools/make-dist-newest.sh
-    $ twine check dist/xdis-$__version__*
+    $ ./admin-tools/make-dist-newest.sh
+    $ twine check dist/xdis-$__version__*.whl
 
 # Check package on github
 
