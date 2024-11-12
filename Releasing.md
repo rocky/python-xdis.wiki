@@ -81,6 +81,10 @@
     $ . ./admin-tools/check-2.4-2.7-versions.sh
     $ git push
 
+# Check using twine
+
+	$ twine check dist/xdis-*.{whl,egg}
+
 # Make packages and tag
 
     $ admin-tools/make-dist-2.4-2.7.sh
@@ -99,7 +103,7 @@
 # Check package on github
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local 3.8.18
+    $ pyenv local 3.11.7 # not the latest 3.11
     $ pip install -e git+https://github.com/rocky/python-xdis#egg=xdis
     $ pydisasm --version
     $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
@@ -117,7 +121,7 @@ Todo: turn this into a script in `admin-tools`
     $ pushd /tmp/gittest
     $ pip install -e git+https://github.com/rocky/python-xdis@$__version__#egg=xdis
     $ pydisasm --version
-    $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-38.pyc
+    $ pydisasm src/xdis/__pycache__/__pkginfo__.cpython-311.pyc
     $ pip uninstall xdis
     $ popd
 
