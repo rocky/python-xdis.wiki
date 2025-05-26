@@ -82,10 +82,6 @@
     $ . ./admin-tools/check-2.4-2.7-versions.sh
     $ git push
 
-# Check using twine
-
-	$ twine check dist/xdis-*.{whl,egg}
-
 # Make packages and tag
 
     $ admin-tools/make-dist-2.4-2.7.sh
@@ -100,6 +96,11 @@
     $ git tag release-python-3.6-$__version__
     $ ./admin-tools/make-dist-newest.sh
     $ twine check dist/xdis-$__version__*.whl
+
+# Check using twine
+
+	$ twine check dist/xdis-*.{whl,egg}
+
 
 # Check package on github
 
