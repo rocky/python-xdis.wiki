@@ -130,7 +130,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Get on PyPI
 
-    $ twine upload dist/trepan2-${__version__}*.{whl,gz}
+    $ twine upload dist/xdis-${__version__}*.{whl,gz}
 
 Check on https://pypi.org/project/xdis/
 
