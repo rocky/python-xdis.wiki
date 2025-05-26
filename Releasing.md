@@ -42,6 +42,7 @@
     $ make ChangeLog
     $ patch -p0 < ChangeLog-spell-corrected.diff
     $ codespell ChangeLog # and fix new errors
+    $ cp ChangeLog ChangeLog-spell-corrected
 
 #  Update NEWS.md from ChangeLog. Then:
 
