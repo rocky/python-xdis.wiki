@@ -12,7 +12,7 @@
 - [Python 3.0 to 3.2](#python-30-to-32)
 - [Python 2.4 to 2.7](#python-24-to-27)
 - [Make packages and tag](#make-packages-and-tag)
-- [Check package on github](#check-package-on-github)
+- [Check package on GitHub](#check-package-on-github)
 - [Release on Github](#release-on-github)
 - [Get on PyPI](#get-on-pypi)
 - [Push/pull tags:](#pushpull-tags)
@@ -40,8 +40,7 @@
 # Update ChangeLog:
 
     $ make ChangeLog
-    $ patch -p0 < ChangeLog-spell-corrected.diff
-    $ codespell ChangeLog # and fix new errors
+    $ head -n 6000 ChangeLog | codespell -
     $ cp ChangeLog ChangeLog-spell-corrected
 
 #  Update NEWS.md from ChangeLog. Then:
@@ -102,7 +101,7 @@
 	$ twine check dist/xdis-*.{whl,egg}
 
 
-# Check package on github
+# Check package on GitHub
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
     $ pyenv local 3.11.7 # not the latest 3.11
@@ -112,7 +111,7 @@
     $ pip uninstall xdis
     $ popd
 
-# Release on Github
+# Release on GitHub
 
 Goto https://github.com/rocky/python-xdis/releases/new
 
