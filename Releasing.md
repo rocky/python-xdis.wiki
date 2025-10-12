@@ -90,17 +90,13 @@
     $ ./admin-tools/make-dist-3.0-3.2.sh
     $ pyenv local 3.5 # We want the earliest Python that has "twine check".
     $ twine check dist/xdis_30-${__version__}.tar.gz
+    $ ./admin-tools/install-all-3.0-3.2.sh
     $ ./admin-tools/make-dist-3.3-3.5.sh
-    $ git tag release-python-3.3-$__version__
+    $ twine check dist/xdis-$__version__*.whl
+    $ ./admin-tools/install-all-3.3-3.5.sh
     $ ./admin-tools/make-dist-3.6-3.10.sh
-    $ git tag release-python-3.6-$__version__
     $ ./admin-tools/make-dist-newest.sh
     $ twine check dist/xdis-$__version__*.whl
-
-# Check using twine
-
-	$ twine check dist/xdis-*.{whl,egg}
-
 
 # Check package on GitHub
 
