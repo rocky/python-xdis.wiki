@@ -84,9 +84,9 @@
 # Make packages and tag
 
     $ admin-tools/make-dist-2.4-2.7.sh
-    $ pyenv local 3.9
-    # $ git tag release-python-2.4-$__version__
-    # $ twine check dist/xdis-$__version__*
+    $ pyenv local 3.5 # The earliest Python that has twine check
+    $ twine check dist/xdis-$__version__*
+    $ ./admin-tools/install-all-2.4-2.7.sh
     $ ./admin-tools/make-dist-3.0-3.2.sh
     $ git tag release-python-3.0-$__version__
     $ ./admin-tools/make-dist-3.3-3.5.sh
