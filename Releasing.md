@@ -4,8 +4,8 @@
 - [Get latest sources:](#get-latest-sources)
 - [Check that new Pythons haven't been released](#check-that-new-pythons-havent-been-released)
 - [Change version in xdis/version.py.](#change-version-in-xdisversionpy)
-- [Update ChangeLog:](#update-changelog)
-- [Update NEWS.md from ChangeLog. Then:](#update-newsmd-from-changelog-then)
+- [Update ChangeLog](#update-changelog)
+- [Update NEWS.md from ChangeLog](#update-newsmd-from-changelog-then)
 - [Make sure pyenv is running and check newer versions](#make-sure-pyenv-is-running-and-check-newer-versions)
 - [Python 3.6 to 3.10](#python-36-to-310)
 - [Python 3.3 to 3.5](#python-33-to-35)
@@ -37,13 +37,13 @@
     $ git commit -m"Get ready for release $__version__" .
 
 
-# Update ChangeLog:
+# Update ChangeLog
 
     $ make ChangeLog
     $ head -n 6000 ChangeLog | codespell -
     $ cp ChangeLog ChangeLog-spell-corrected
 
-#  Update NEWS.md from ChangeLog. Then:
+#  Update NEWS.md from ChangeLog
 
     $ emacs NEWS.md
     $ make check
